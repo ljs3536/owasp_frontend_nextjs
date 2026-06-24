@@ -1,0 +1,1235 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "Security Scanner 홈으로 이동" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e9]
+          - generic [ref=e12]:
+            - text: Security Scanner
+            - paragraph [ref=e13]: AI-Powered Vulnerability Detection
+        - navigation "메인 네비게이션" [ref=e14]:
+          - link "스캔" [ref=e15] [cursor=pointer]:
+            - /url: /scan
+          - link "SBOM" [ref=e16] [cursor=pointer]:
+            - /url: /sbom
+          - link "기능" [ref=e17] [cursor=pointer]:
+            - /url: /#features
+          - link "공급망" [ref=e18] [cursor=pointer]:
+            - /url: /#supply-chain
+          - link "데모" [ref=e19] [cursor=pointer]:
+            - /url: /#demo
+          - link "가격" [ref=e20] [cursor=pointer]:
+            - /url: /#pricing
+          - link "FAQ" [ref=e21] [cursor=pointer]:
+            - /url: /#faq
+        - generic [ref=e22]:
+          - button "로그인" [ref=e23] [cursor=pointer]
+          - button "무료 체험" [ref=e24] [cursor=pointer]
+    - main [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: "외부 기준: clean 11/15 PASS"
+            - heading "오탐을 줄이는 차세대 보안 분석" [level=1] [ref=e35]:
+              - text: 오탐을 줄이는
+              - text: 차세대 보안 분석
+            - paragraph [ref=e36]:
+              - text: 오탐 분류와 긴 분석 시간에 지치셨나요?
+              - strong [ref=e37]: Security Scanner
+              - text: 는 근거와 재현 정보를 함께 리포트합니다.
+            - generic [ref=e38]:
+              - link "무료로 시작하기" [ref=e39] [cursor=pointer]:
+                - /url: "#demo"
+                - text: 무료로 시작하기
+              - link "가격 확인하기" [ref=e41] [cursor=pointer]:
+                - /url: "#pricing"
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - generic [ref=e44]: "32"
+                - generic [ref=e45]: 분석기
+              - generic [ref=e47]:
+                - generic [ref=e48]: "2"
+                - generic [ref=e49]: 배포 옵션
+              - generic [ref=e51]:
+                - generic [ref=e52]: 11/15
+                - generic [ref=e53]: Clean hold-out
+          - generic [ref=e54]:
+            - generic [ref=e57]:
+              - generic [ref=e63]: scan_results.json
+              - generic [ref=e64]:
+                - generic [ref=e66]:
+                  - generic [ref=e67]: 11/15
+                  - generic [ref=e68]: Generic-only
+                - heading "Scorecard(외부 기준)" [level=3] [ref=e69]
+                - paragraph [ref=e70]: "Clean hold-out: 11/15 PASS"
+                - paragraph [ref=e71]: "Q2 blind: 2/12 PASS"
+              - generic [ref=e72]:
+                - generic [ref=e73]:
+                  - generic [ref=e74]: 2/12
+                  - generic [ref=e75]: Q2 Blind
+                - generic [ref=e76]:
+                  - generic [ref=e77]: "32"
+                  - generic [ref=e78]: 분석기
+                - generic [ref=e79]:
+                  - generic [ref=e80]: ms급
+                  - generic [ref=e81]: 분석 속도
+            - generic [ref=e82]:
+              - img [ref=e84]
+              - generic [ref=e86]:
+                - generic [ref=e87]: 근거 기반 검증
+                - generic [ref=e88]: SoT 자동 반영
+            - generic [ref=e89]:
+              - img [ref=e91]
+              - generic [ref=e93]:
+                - generic [ref=e94]: 소스코드 비업로드
+                - generic [ref=e95]: 온프레미스 지원
+        - generic [ref=e96]:
+          - generic [ref=e97]: Scroll
+          - img [ref=e98]
+      - generic [ref=e101]:
+        - generic [ref=e102]:
+          - paragraph [ref=e103]: 과장 없는 메시지를 위해, 페이지의 핵심 문구를 “근거(SoT/테스트/리포트)”에 맞춰 제공합니다
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: 🧾
+              - generic [ref=e107]: CC/GS 적합성 검증(내부)
+            - generic [ref=e108]:
+              - generic [ref=e109]: 📌
+              - generic [ref=e110]: 계약 SLA(SoT)
+            - generic [ref=e111]:
+              - generic [ref=e112]: 🧩
+              - generic [ref=e113]: SaaS + 온프레미스
+            - generic [ref=e114]:
+              - generic [ref=e115]: 📄
+              - generic [ref=e116]: 표준 리포트(SARIF/HTML/JSON)
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - img [ref=e119]
+            - generic [ref=e121]: CC/GS
+            - generic [ref=e122]: 준비 중(내부)
+          - generic [ref=e123]:
+            - img [ref=e124]
+            - generic [ref=e126]: SLA
+            - generic [ref=e127]: SoT 기반
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - generic [ref=e131]: Audit Log
+            - generic [ref=e132]: 옵션
+          - generic [ref=e133]:
+            - img [ref=e134]
+            - generic [ref=e136]: Metrics
+            - generic [ref=e137]: Prometheus
+        - generic [ref=e138]:
+          - generic [ref=e139]:
+            - generic [ref=e140]: 🔒
+            - generic [ref=e141]: 소스코드 비업로드(온프레미스)
+          - generic [ref=e142]:
+            - generic [ref=e143]: 🧱
+            - generic [ref=e144]: 망분리/온프레미스 배포
+          - generic [ref=e145]:
+            - generic [ref=e146]: 📦
+            - generic [ref=e147]: Docker/Helm 배포
+          - generic [ref=e148]:
+            - generic [ref=e149]: 🧾
+            - generic [ref=e150]: 감사 로그(옵션)
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e154]: The Problem
+          - heading "기존 보안 도구의 한계" [level=2] [ref=e155]
+          - paragraph [ref=e156]: 많은 기업들이 SAST 도구를 도입하지만, 실제로 효과를 보는 곳은 드뭅니다. 이유가 무엇일까요?
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - generic [ref=e159]: 😫
+            - heading "오탐 처리에 낭비되는 시간" [level=3] [ref=e160]
+            - paragraph [ref=e161]: 기존 SAST 도구는 오탐이 많아, 개발자가 실제 취약점 대신 경고를 분류하느라 시간을 소모합니다.
+            - generic [ref=e162]:
+              - generic [ref=e163]: 오탐
+              - generic [ref=e164]: 검토 비용
+          - generic [ref=e165]:
+            - generic [ref=e166]: 🐢
+            - heading "CI/CD 파이프라인 지연" [level=3] [ref=e167]
+            - paragraph [ref=e168]: 분석 시간이 길면 빌드/배포가 느려져 DevSecOps 자동화가 어려워집니다.
+            - generic [ref=e169]:
+              - generic [ref=e170]: 지연
+              - generic [ref=e171]: 자동화
+          - generic [ref=e172]:
+            - generic [ref=e173]: 💸
+            - heading "높은 도입 비용" [level=3] [ref=e174]
+            - paragraph [ref=e175]: 설치/운영/권한/정책/리포트 체계를 갖추는 데 시간이 많이 들면, 도입 자체가 장벽이 됩니다.
+            - generic [ref=e176]:
+              - generic [ref=e177]: 복잡
+              - generic [ref=e178]: 도입 장벽
+        - generic [ref=e179]:
+          - paragraph [ref=e180]: 이런 문제들을 겪고 계신가요?
+          - link "해결책 보기" [ref=e181] [cursor=pointer]:
+            - /url: "#solution"
+            - text: 해결책 보기
+            - img [ref=e182]
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]: The Solution
+          - heading "3단계 정밀 분석 시스템" [level=2] [ref=e188]
+          - paragraph [ref=e189]:
+            - text: Security Scanner는 세 겹의 방어 체계로
+            - text: 불필요한 경고를 줄이고, 근거 기반 리포트만 제공합니다.
+        - generic [ref=e190]:
+          - generic [ref=e192]:
+            - generic [ref=e193]: "01"
+            - generic [ref=e194]:
+              - heading "조기 안전 변수 식별" [level=3] [ref=e195]
+              - paragraph [ref=e196]: 파라미터 바인딩, ORM 패턴, escape 함수 등 안전한 코드를 먼저 식별하여 불필요한 경고를 제거합니다.
+            - list [ref=e198]:
+              - listitem [ref=e199]:
+                - img [ref=e200]
+                - generic [ref=e202]: Parameterized Query 인식
+              - listitem [ref=e203]:
+                - img [ref=e204]
+                - generic [ref=e206]: ORM 패턴 탐지
+              - listitem [ref=e207]:
+                - img [ref=e208]
+                - generic [ref=e210]: 안전 함수 화이트리스트
+          - generic [ref=e211]:
+            - generic [ref=e212]: 핵심 기술
+            - generic [ref=e213]:
+              - generic [ref=e214]: "02"
+              - generic [ref=e215]:
+                - heading "반복문 분석 알고리즘" [level=3] [ref=e216]
+                - paragraph [ref=e217]: 핵심 기술. 반복문 내부의 데이터 흐름을 추적하여 복잡한 취약점도 탐지합니다.
+              - list [ref=e219]:
+                - listitem [ref=e220]:
+                  - img [ref=e221]
+                  - generic [ref=e223]: 루프 불변 코드 분석
+                - listitem [ref=e224]:
+                  - img [ref=e225]
+                  - generic [ref=e227]: 컬렉션 상태 추적
+                - listitem [ref=e228]:
+                  - img [ref=e229]
+                  - generic [ref=e231]: 조건 분기 평가
+          - generic [ref=e233]:
+            - generic [ref=e234]: "03"
+            - generic [ref=e235]:
+              - heading "최종 검증 단계" [level=3] [ref=e236]
+              - paragraph [ref=e237]: 탐지 결과에 CWE/OWASP 매핑과 근거를 붙이고, 검증 로그로 재현 가능성을 확인합니다.
+            - list [ref=e239]:
+              - listitem [ref=e240]:
+                - img [ref=e241]
+                - generic [ref=e243]: 다중 신뢰도 검증
+              - listitem [ref=e244]:
+                - img [ref=e245]
+                - generic [ref=e247]: CWE/OWASP 매핑
+              - listitem [ref=e248]:
+                - img [ref=e249]
+                - generic [ref=e251]: 증거 기반 리포트
+        - generic [ref=e253]:
+          - generic [ref=e254]:
+            - generic [ref=e255]: 11/15
+            - generic [ref=e256]: Clean hold-out
+          - generic [ref=e258]:
+            - generic [ref=e259]: 2/12
+            - generic [ref=e260]: Q2 blind
+          - generic [ref=e262]:
+            - generic [ref=e263]: 공개
+            - generic [ref=e264]: FP/FN 근거
+      - generic [ref=e266]:
+        - generic [ref=e267]:
+          - generic [ref=e268]: Live Demo
+          - heading "직접 체험해보세요" [level=2] [ref=e269]
+          - paragraph [ref=e270]:
+            - text: 코드를 입력하면 실시간으로 보안 취약점을 분석합니다.
+            - text: 근거 기반 탐지 결과와 수정 가이드를 확인하세요.
+        - generic [ref=e271]:
+          - button "Python" [ref=e272] [cursor=pointer]
+          - button "JavaScript" [ref=e273] [cursor=pointer]
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - generic [ref=e282]: vulnerable.py
+            - textbox [ref=e284]: "# SQL Injection 취약점 예시 from flask import Flask, request import sqlite3 app = Flask(__name__) @app.route('/user') def get_user(): user_id = request.args.get('id') # 취약한 코드: 사용자 입력을 직접 쿼리에 연결 query = \"SELECT * FROM users WHERE id = \" + user_id conn = sqlite3.connect('db.sqlite') result = conn.execute(query) # SQL Injection! return str(result.fetchall()) @app.route('/user_safe') def get_user_safe(): user_id = request.args.get('id') # 안전한 코드: 파라미터 바인딩 사용 query = \"SELECT * FROM users WHERE id = ?\" conn = sqlite3.connect('db.sqlite') result = conn.execute(query, (user_id,)) # Safe! return str(result.fetchall())"
+            - button "보안 스캔 실행" [ref=e286] [cursor=pointer]:
+              - img [ref=e287]
+              - text: 보안 스캔 실행
+          - generic [ref=e289]:
+            - heading "분석 결과" [level=3] [ref=e291]
+            - generic [ref=e293]:
+              - img [ref=e294]
+              - paragraph [ref=e296]: "\"보안 스캔 실행\" 버튼을 클릭하세요"
+        - generic [ref=e297]:
+          - paragraph [ref=e298]: 전체 기능을 사용하려면 무료 체험을 시작하세요
+          - link "무료 체험 시작" [ref=e299] [cursor=pointer]:
+            - /url: "#pricing"
+            - text: 무료 체험 시작
+            - img [ref=e300]
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - generic [ref=e305]: 32 Analyzers
+          - heading "업계 최고 수준의 분석 엔진" [level=2] [ref=e306]
+          - paragraph [ref=e307]:
+            - text: "계약 표기 가능 여부는 증빙(`contract_performance.json`) 기반으로 자동 표시됩니다."
+            - text: "증빙 생성 시각: 2026-03-19 05:11:01"
+        - generic [ref=e308]:
+          - generic [ref=e309]:
+            - generic [ref=e310]: "32"
+            - generic [ref=e311]: 전체 분석기
+          - generic [ref=e312]:
+            - generic [ref=e313]: "31"
+            - generic [ref=e314]: 계약 SLA 가능
+          - generic [ref=e315]:
+            - generic [ref=e316]: "12"
+            - generic [ref=e317]: 정확도 SLA(Real Corpus)
+          - generic [ref=e318]:
+            - generic [ref=e319]: "19"
+            - generic [ref=e320]: 정합성 SLA(Snapshot)
+        - generic [ref=e321]:
+          - button "🛡️ 보안 취약점 10" [ref=e322] [cursor=pointer]:
+            - generic [ref=e323]: 🛡️
+            - generic [ref=e324]: 보안 취약점
+            - generic [ref=e325]: "10"
+          - button "🔐 암호화 3" [ref=e326] [cursor=pointer]:
+            - generic [ref=e327]: 🔐
+            - generic [ref=e328]: 암호화
+            - generic [ref=e329]: "3"
+          - button "⚙️ 보안 설정 4" [ref=e330] [cursor=pointer]:
+            - generic [ref=e331]: ⚙️
+            - generic [ref=e332]: 보안 설정
+            - generic [ref=e333]: "4"
+          - button "🔬 고급 분석 5" [ref=e334] [cursor=pointer]:
+            - generic [ref=e335]: 🔬
+            - generic [ref=e336]: 고급 분석
+            - generic [ref=e337]: "5"
+          - button "📦 공급망 2" [ref=e338] [cursor=pointer]:
+            - generic [ref=e339]: 📦
+            - generic [ref=e340]: 공급망
+            - generic [ref=e341]: "2"
+          - button "✨ 코드 품질 7" [ref=e342] [cursor=pointer]:
+            - generic [ref=e343]: ✨
+            - generic [ref=e344]: 코드 품질
+            - generic [ref=e345]: "7"
+        - generic [ref=e346]:
+          - button "SQL Injection V2 SOTA sqli SLA CRITICAL Python JavaScript" [ref=e348] [cursor=pointer]:
+            - generic [ref=e350]:
+              - generic [ref=e351]:
+                - heading "SQL Injection" [level=3] [ref=e352]
+                - generic [ref=e353]: V2 SOTA
+              - code [ref=e354]: sqli
+            - generic [ref=e355]:
+              - generic [ref=e356]: SLA
+              - generic [ref=e357]: CRITICAL
+              - generic [ref=e358]:
+                - generic [ref=e359]: Python
+                - generic [ref=e360]: JavaScript
+              - img [ref=e361]
+          - button "Cross-Site Scripting V2 SOTA xss SLA CRITICAL Python JavaScript" [ref=e364] [cursor=pointer]:
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - heading "Cross-Site Scripting" [level=3] [ref=e368]
+                - generic [ref=e369]: V2 SOTA
+              - code [ref=e370]: xss
+            - generic [ref=e371]:
+              - generic [ref=e372]: SLA
+              - generic [ref=e373]: CRITICAL
+              - generic [ref=e374]:
+                - generic [ref=e375]: Python
+                - generic [ref=e376]: JavaScript
+              - img [ref=e377]
+          - button "Command Injection V2 SOTA cmd_injection SLA CRITICAL Python" [ref=e380] [cursor=pointer]:
+            - generic [ref=e382]:
+              - generic [ref=e383]:
+                - heading "Command Injection" [level=3] [ref=e384]
+                - generic [ref=e385]: V2 SOTA
+              - code [ref=e386]: cmd_injection
+            - generic [ref=e387]:
+              - generic [ref=e388]: SLA
+              - generic [ref=e389]: CRITICAL
+              - generic [ref=e391]: Python
+              - img [ref=e392]
+          - button "Path Traversal V2 SOTA path_traversal SLA HIGH Python" [ref=e395] [cursor=pointer]:
+            - generic [ref=e397]:
+              - generic [ref=e398]:
+                - heading "Path Traversal" [level=3] [ref=e399]
+                - generic [ref=e400]: V2 SOTA
+              - code [ref=e401]: path_traversal
+            - generic [ref=e402]:
+              - generic [ref=e403]: SLA
+              - generic [ref=e404]: HIGH
+              - generic [ref=e406]: Python
+              - img [ref=e407]
+          - button "SSRF ssrf SLA HIGH Python" [ref=e410] [cursor=pointer]:
+            - generic [ref=e412]:
+              - heading "SSRF" [level=3] [ref=e414]
+              - code [ref=e415]: ssrf
+            - generic [ref=e416]:
+              - generic [ref=e417]: SLA
+              - generic [ref=e418]: HIGH
+              - generic [ref=e420]: Python
+              - img [ref=e421]
+          - button "XXE Injection xxe SLA HIGH Python" [ref=e424] [cursor=pointer]:
+            - generic [ref=e426]:
+              - heading "XXE Injection" [level=3] [ref=e428]
+              - code [ref=e429]: xxe
+            - generic [ref=e430]:
+              - generic [ref=e431]: SLA
+              - generic [ref=e432]: HIGH
+              - generic [ref=e434]: Python
+              - img [ref=e435]
+          - button "Unsafe Deserialization unsafe_deser SLA CRITICAL Python" [ref=e438] [cursor=pointer]:
+            - generic [ref=e440]:
+              - heading "Unsafe Deserialization" [level=3] [ref=e442]
+              - code [ref=e443]: unsafe_deser
+            - generic [ref=e444]:
+              - generic [ref=e445]: SLA
+              - generic [ref=e446]: CRITICAL
+              - generic [ref=e448]: Python
+              - img [ref=e449]
+          - button "LDAP Injection ldap_injection SLA HIGH Python" [ref=e452] [cursor=pointer]:
+            - generic [ref=e454]:
+              - heading "LDAP Injection" [level=3] [ref=e456]
+              - code [ref=e457]: ldap_injection
+            - generic [ref=e458]:
+              - generic [ref=e459]: SLA
+              - generic [ref=e460]: HIGH
+              - generic [ref=e462]: Python
+              - img [ref=e463]
+          - button "Authentication Bypass auth_bypass SLA CRITICAL Python JavaScript" [ref=e466] [cursor=pointer]:
+            - generic [ref=e468]:
+              - heading "Authentication Bypass" [level=3] [ref=e470]
+              - code [ref=e471]: auth_bypass
+            - generic [ref=e472]:
+              - generic [ref=e473]: SLA
+              - generic [ref=e474]: CRITICAL
+              - generic [ref=e475]:
+                - generic [ref=e476]: Python
+                - generic [ref=e477]: JavaScript
+              - img [ref=e478]
+          - button "Insecure File Upload file_upload SLA HIGH Python" [ref=e481] [cursor=pointer]:
+            - generic [ref=e483]:
+              - heading "Insecure File Upload" [level=3] [ref=e485]
+              - code [ref=e486]: file_upload
+            - generic [ref=e487]:
+              - generic [ref=e488]: SLA
+              - generic [ref=e489]: HIGH
+              - generic [ref=e491]: Python
+              - img [ref=e492]
+        - generic [ref=e494]:
+          - heading "OWASP Top 10 2021 매핑(지원 범위)" [level=3] [ref=e495]
+          - paragraph [ref=e496]: "※ 매핑은 기능 지원 범위를 의미하며, 정확도/계약 SLA는 증빙(`contract_performance.json`) 기준으로 산정됩니다."
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - generic [ref=e499]: A01
+              - generic [ref=e500]: Broken Access Control
+              - generic [ref=e501]:
+                - generic [ref=e502]: path_traversal
+                - generic [ref=e503]: auth_bypass
+            - generic [ref=e504]:
+              - generic [ref=e505]: A02
+              - generic [ref=e506]: Cryptographic Failures
+              - generic [ref=e507]:
+                - generic [ref=e508]: weak_crypto
+                - generic [ref=e509]: weak_random
+                - generic [ref=e510]: hardcoded_secrets
+            - generic [ref=e511]:
+              - generic [ref=e512]: A03
+              - generic [ref=e513]: Injection
+              - generic [ref=e514]:
+                - generic [ref=e515]: sqli
+                - generic [ref=e516]: xss
+                - generic [ref=e517]: cmd_injection
+                - generic [ref=e518]: ldap_injection
+                - generic [ref=e519]: xxe
+            - generic [ref=e520]:
+              - generic [ref=e521]: A04
+              - generic [ref=e522]: Insecure Design
+              - generic [ref=e523]:
+                - generic [ref=e524]: file_upload
+                - generic [ref=e525]: toctou
+            - generic [ref=e526]:
+              - generic [ref=e527]: A05
+              - generic [ref=e528]: Security Misconfiguration
+              - generic [ref=e529]:
+                - generic [ref=e530]: cors
+                - generic [ref=e531]: secure_cookie
+                - generic [ref=e532]: config_hardening
+            - generic [ref=e533]:
+              - generic [ref=e534]: A06
+              - generic [ref=e535]: Vulnerable Components
+              - generic [ref=e537]: dependency_vuln
+            - generic [ref=e538]:
+              - generic [ref=e539]: A07
+              - generic [ref=e540]: Auth Failures
+              - generic [ref=e541]:
+                - generic [ref=e542]: auth_bypass
+                - generic [ref=e543]: js_auth
+            - generic [ref=e544]:
+              - generic [ref=e545]: A08
+              - generic [ref=e546]: Integrity Failures
+              - generic [ref=e548]: unsafe_deser
+            - generic [ref=e549]:
+              - generic [ref=e550]: A09
+              - generic [ref=e551]: Logging Failures
+              - generic [ref=e553]: logging
+            - generic [ref=e554]:
+              - generic [ref=e555]: A10
+              - generic [ref=e556]: SSRF
+              - generic [ref=e558]: ssrf
+      - generic [ref=e560]:
+        - generic [ref=e561]:
+          - generic [ref=e562]:
+            - img [ref=e563]
+            - generic [ref=e565]: Supply Chain Security
+          - heading "SBOM 기반 공급망 보안 관리" [level=2] [ref=e566]
+          - paragraph [ref=e567]: CycloneDX 1.6 표준 SBOM을 생성하고, 5가지 공급망 위협을 자동 탐지하여 소프트웨어 자산 가시성과 운영 리스크 관리를 통합합니다.
+        - generic [ref=e568]:
+          - generic [ref=e569]:
+            - img [ref=e571]
+            - heading "CycloneDX 1.6 SBOM 생성" [level=3] [ref=e573]
+            - paragraph [ref=e574]: 국제 표준 CycloneDX 1.6 형식으로 소프트웨어 구성요소 목록을 자동 생성합니다.
+            - list [ref=e575]:
+              - listitem [ref=e576]:
+                - generic [ref=e577]: •
+                - generic [ref=e578]: Python (pip, poetry)
+              - listitem [ref=e579]:
+                - generic [ref=e580]: •
+                - generic [ref=e581]: npm (package-lock.json)
+              - listitem [ref=e582]:
+                - generic [ref=e583]: •
+                - generic [ref=e584]: Component 자동 병합
+              - listitem [ref=e585]:
+                - generic [ref=e586]: •
+                - generic [ref=e587]: Dependency 추적
+          - generic [ref=e588]:
+            - img [ref=e590]
+            - heading "공급망 위협 탐지" [level=3] [ref=e592]
+            - paragraph [ref=e593]: SBOM 기반으로 5가지 공급망 보안 위협을 자동으로 탐지합니다.
+            - list [ref=e594]:
+              - listitem [ref=e595]:
+                - generic [ref=e596]: •
+                - generic [ref=e597]: Typosquatting 의심
+              - listitem [ref=e598]:
+                - generic [ref=e599]: •
+                - generic [ref=e600]: Dependency Confusion
+              - listitem [ref=e601]:
+                - generic [ref=e602]: •
+                - generic [ref=e603]: 알려진 취약 OSS
+              - listitem [ref=e604]:
+                - generic [ref=e605]: •
+                - generic [ref=e606]: Unpinned 의존성
+          - generic [ref=e607]:
+            - img [ref=e609]
+            - heading "오프라인 우선 구조" [level=3] [ref=e611]
+            - paragraph [ref=e612]: 폐쇄망·공공망 환경에서 외부 네트워크 없이도 SBOM 생성과 위협 탐지가 가능합니다.
+            - list [ref=e613]:
+              - listitem [ref=e614]:
+                - generic [ref=e615]: •
+                - generic [ref=e616]: OSV API 선택적 활성화
+              - listitem [ref=e617]:
+                - generic [ref=e618]: •
+                - generic [ref=e619]: 로컬 취약점 DB
+              - listitem [ref=e620]:
+                - generic [ref=e621]: •
+                - generic [ref=e622]: 정책 기반 통제
+              - listitem [ref=e623]:
+                - generic [ref=e624]: •
+                - generic [ref=e625]: CI/CD 통합
+          - generic [ref=e626]:
+            - img [ref=e628]
+            - heading "운영형 대시보드" [level=3] [ref=e630]
+            - paragraph [ref=e631]: SBOM을 단순 파일이 아니라 운영 가능한 자산으로 관리할 수 있습니다.
+            - list [ref=e632]:
+              - listitem [ref=e633]:
+                - generic [ref=e634]: •
+                - generic [ref=e635]: Risk Score 산출
+              - listitem [ref=e636]:
+                - generic [ref=e637]: •
+                - generic [ref=e638]: Component 인벤토리
+              - listitem [ref=e639]:
+                - generic [ref=e640]: •
+                - generic [ref=e641]: Vulnerability 연계
+              - listitem [ref=e642]:
+                - generic [ref=e643]: •
+                - generic [ref=e644]: Threat 가시화
+        - generic [ref=e645]:
+          - generic [ref=e646]:
+            - heading "공급망 위협 탐지 시나리오" [level=3] [ref=e647]
+            - paragraph [ref=e648]: SBOM 기반으로 5가지 공급망 보안 위협을 자동 탐지하고 Risk Score를 산출합니다.
+          - generic [ref=e649]:
+            - generic [ref=e650]:
+              - generic [ref=e651]:
+                - heading "Known Vulnerable Component" [level=4] [ref=e652]
+                - generic [ref=e653]: HIGH
+              - paragraph [ref=e654]: 알려진 보안 취약점이 있는 오픈소스 컴포넌트 탐지
+            - generic [ref=e655]:
+              - generic [ref=e656]:
+                - heading "Typosquatting Suspect" [level=4] [ref=e657]
+                - generic [ref=e658]: MEDIUM
+              - paragraph [ref=e659]: 유명 패키지명을 모방한 악성 패키지 의심 탐지
+            - generic [ref=e660]:
+              - generic [ref=e661]:
+                - heading "Dependency Confusion Risk" [level=4] [ref=e662]
+                - generic [ref=e663]: MEDIUM
+              - paragraph [ref=e664]: 내부 패키지명과 공개 저장소 충돌 위험 탐지
+            - generic [ref=e665]:
+              - generic [ref=e666]:
+                - heading "Unpinned Dependency" [level=4] [ref=e667]
+                - generic [ref=e668]: LOW
+              - paragraph [ref=e669]: 버전 고정되지 않은 의존성으로 인한 drift 위험
+            - generic [ref=e670]:
+              - generic [ref=e671]:
+                - heading "Missing License Metadata" [level=4] [ref=e672]
+                - generic [ref=e673]: INFO
+              - paragraph [ref=e674]: 라이선스 정보 누락으로 인한 컴플라이언스 리스크
+        - generic [ref=e675]:
+          - link "지금 SBOM 생성하기" [ref=e676] [cursor=pointer]:
+            - /url: /scan
+            - img [ref=e677]
+            - generic [ref=e679]: 지금 SBOM 생성하기
+          - paragraph [ref=e680]: Python, npm 프로젝트의 SBOM을 즉시 생성하고 공급망 위협을 탐지해보세요
+      - generic [ref=e682]:
+        - generic [ref=e683]:
+          - generic [ref=e684]: Enterprise Security
+          - heading "고객의 소스코드는 고객 인프라에만 존재합니다" [level=2] [ref=e685]:
+            - text: 고객의 소스코드는
+            - text: 고객 인프라에만 존재합니다
+          - paragraph [ref=e686]:
+            - text: 우리는 코드를 받지 않습니다. 분석 엔진이 고객에게 가서 일하고,
+            - text: 익명화된 리포트만 선택적으로 전송됩니다.
+        - generic [ref=e687]:
+          - generic [ref=e688]:
+            - img [ref=e690]
+            - heading "소스코드 비업로드" [level=3] [ref=e692]
+            - paragraph [ref=e693]: 코드가 고객 인프라를 벗어나지 않습니다. 분석 엔진이 고객에게 가서 일합니다.
+          - generic [ref=e694]:
+            - img [ref=e696]
+            - heading "프라이버시 옵션" [level=3] [ref=e698]
+            - paragraph [ref=e699]: 코드 스니펫 제거, 파일 경로 익명화 등 민감 정보 보호 옵션을 제공합니다.
+          - generic [ref=e700]:
+            - img [ref=e702]
+            - heading "표준 포맷 출력" [level=3] [ref=e704]
+            - paragraph [ref=e705]: SARIF, JSON, SPDX 등 업계 표준 포맷으로 출력하여 기존 도구와 연동됩니다.
+          - generic [ref=e706]:
+            - img [ref=e708]
+            - heading "감사 가능성" [level=3] [ref=e710]
+            - paragraph [ref=e711]: 검증 스위트와 테스트 케이스를 함께 제공하여 탐지 성능을 직접 검증할 수 있습니다.
+        - generic [ref=e712]:
+          - generic [ref=e713]:
+            - button "완전 온프레미스" [ref=e714] [cursor=pointer]
+            - button "로컬 에이전트 + 대시보드" [ref=e715] [cursor=pointer]
+            - button "CI/CD 통합" [ref=e716] [cursor=pointer]
+          - generic [ref=e718]:
+            - generic [ref=e719]:
+              - heading "완전 온프레미스" [level=3] [ref=e720]
+              - paragraph [ref=e721]: 소스코드가 절대 외부로 나가지 않습니다
+              - paragraph [ref=e722]: 고객 인프라 내부에서만 스캐너가 실행됩니다. Docker 컨테이너 또는 Python 패키지로 설치하면, 모든 분석이 사내 네트워크 안에서 완료됩니다.
+              - list [ref=e723]:
+                - listitem [ref=e724]:
+                  - img [ref=e725]
+                  - generic [ref=e727]: 100% 오프라인 동작 가능
+                - listitem [ref=e728]:
+                  - img [ref=e729]
+                  - generic [ref=e731]: 사내 서버/K8s/Private Cloud 배포
+                - listitem [ref=e732]:
+                  - img [ref=e733]
+                  - generic [ref=e735]: CLI 또는 REST API 선택
+                - listitem [ref=e736]:
+                  - img [ref=e737]
+                  - generic [ref=e739]: 결과는 SARIF/JSON으로 로컬 저장
+            - generic [ref=e740]:
+              - generic [ref=e746]: 예제 코드
+              - code [ref=e748]: "# 고객 인프라 내부에서 실행 pip install securityscanner # 전체 프로젝트 스캔 (오프라인) securityscanner scan --target ./src \\ --profile security_extended \\ --format sarif > report.sarif # 코드 스니펫 제거 + 경로 익명화 securityscanner scan --target ./src \\ --no-snippets --anonymize-paths"
+        - generic [ref=e749]:
+          - heading "우리가 코드를 다루는 방식" [level=3] [ref=e750]
+          - generic [ref=e751]:
+            - generic [ref=e752]:
+              - generic [ref=e753]:
+                - img [ref=e755]
+                - generic [ref=e757]: 고객 코드
+                - generic [ref=e758]: 고객 인프라에 위치
+              - img [ref=e760]
+              - generic [ref=e762]:
+                - img [ref=e764]
+                - generic [ref=e766]: 스캐너 실행
+                - generic [ref=e767]: 고객 인프라 내부에서
+              - img [ref=e769]
+              - generic [ref=e771]:
+                - img [ref=e773]
+                - generic [ref=e775]: 결과 리포트
+                - generic [ref=e776]: SARIF/JSON (로컬 저장)
+            - generic [ref=e777]:
+              - generic [ref=e778]:
+                - generic [ref=e779]:
+                  - img [ref=e780]
+                  - generic [ref=e782]: 우리가 받지 않는 것
+                - list [ref=e783]:
+                  - listitem [ref=e784]: 소스코드 파일
+                  - listitem [ref=e786]: 코드 스니펫
+                  - listitem [ref=e788]: 실제 파일 경로
+                  - listitem [ref=e790]: 비즈니스 로직 정보
+              - generic [ref=e792]:
+                - generic [ref=e793]:
+                  - img [ref=e794]
+                  - generic [ref=e796]: 선택적으로 전송 가능
+                - list [ref=e797]:
+                  - listitem [ref=e798]: 익명화된 이슈 통계
+                  - listitem [ref=e800]: CWE/취약점 유형 집계
+                  - listitem [ref=e802]: 스캔 성능 메트릭
+                  - listitem [ref=e804]: 라이선스 검증 정보
+        - generic [ref=e806]:
+          - paragraph [ref=e807]: 엔터프라이즈 보안 요구사항을 고려한 설계
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - img [ref=e810]
+              - generic [ref=e812]: Air-Gapped 환경 지원
+            - generic [ref=e813]:
+              - img [ref=e814]
+              - generic [ref=e816]: 망분리 환경 호환
+            - generic [ref=e817]:
+              - img [ref=e818]
+              - generic [ref=e820]: ISMS-P 대응 아키텍처
+            - generic [ref=e821]:
+              - img [ref=e822]
+              - generic [ref=e824]: 금융권 보안 요구사항 대응 설계
+      - generic [ref=e826]:
+        - generic [ref=e827]:
+          - generic [ref=e828]: Commercial Validation
+          - heading "근거 기반 검증(SoT 자동 반영)" [level=2] [ref=e829]
+          - paragraph [ref=e830]: "모든 수치는 `artifacts/contracts/latest/contract_performance.json`(SoT)에서 직접 로드됩니다. 계약서에 “정확도 SLA”로 표기 가능한 항목은 `contract_eligible=true`로 한정합니다."
+        - generic [ref=e831]:
+          - button "Real Corpus SLA (12) 12 SLA" [ref=e832] [cursor=pointer]:
+            - generic [ref=e833]: Real Corpus SLA (12)
+            - generic [ref=e834]: "12"
+            - generic [ref=e835]: SLA
+          - button "Snapshot SLA (19) 19 SLA" [ref=e836] [cursor=pointer]:
+            - generic [ref=e837]: Snapshot SLA (19)
+            - generic [ref=e838]: "19"
+            - generic [ref=e839]: SLA
+          - button "Real Corpus 참고 (0) 0" [ref=e840] [cursor=pointer]:
+            - generic [ref=e841]: Real Corpus 참고 (0)
+            - generic [ref=e842]: "0"
+          - button "Synthetic 회귀 (0) 0" [ref=e843] [cursor=pointer]:
+            - generic [ref=e844]: Synthetic 회귀 (0)
+            - generic [ref=e845]: "0"
+        - generic [ref=e846]:
+          - text: "Evidence 로드 실패: signal is aborted without reason"
+          - generic [ref=e847]: "백엔드 실행(`uvicorn unified_analyzers.server.main:app --port 8000`) 및 Evidence 생성 여부를 확인하세요."
+      - generic [ref=e850]:
+        - generic [ref=e851]:
+          - heading "왜 오탐 재발 방지를 말하나요?" [level=2] [ref=e852]
+          - paragraph [ref=e853]:
+            - text: 기존 보안 스캐너는 오탐으로 개발자를 지치게 합니다.
+            - strong [ref=e854]: Security Scanner
+            - text: 는 다른 접근을 택했습니다.
+          - list [ref=e855]:
+            - listitem [ref=e856]:
+              - generic [ref=e857]: ✓
+              - generic [ref=e858]:
+                - text: Safe Corpus(회귀용) 기준으로
+                - strong [ref=e859]: 동일 오탐 재발
+                - text: 을 방지합니다.
+            - listitem [ref=e860]:
+              - generic [ref=e861]: ✓
+              - generic [ref=e862]:
+                - text: Vulnerable Corpus(회귀용)에서 탐지 성능을
+                - strong [ref=e863]: 지속적으로 검증
+                - text: 합니다.
+            - listitem [ref=e864]:
+              - generic [ref=e865]: ✓
+              - generic [ref=e866]:
+                - text: 새로운 오탐이 발견되면 코퍼스에 편입하고 규칙을 수정해,
+                - strong [ref=e867]: 같은 오탐이 두 번 다시 나오지 않게
+                - text: 만듭니다.
+          - paragraph [ref=e868]: "* 모든 상황에서 오탐이 “제로”라는 뜻이 아니라, 우리가 관리하는 코퍼스 기준으로 동일 FP 재발을 줄이는 품질 관리 체계를 의미합니다."
+        - generic [ref=e870]:
+          - generic [ref=e871]: FP 재발 방지 품질 관리 체계
+          - generic [ref=e872]:
+            - generic [ref=e873]:
+              - generic [ref=e874]:
+                - generic [ref=e875]: Safe Corpus
+                - generic [ref=e876]: FP 재발 방지(회귀)
+              - generic [ref=e877]:
+                - generic [ref=e878]: Safe Code검증된 안전 코드
+                - generic [ref=e879]: ▶
+                - generic [ref=e880]: 재발 없음
+            - generic [ref=e881]:
+              - generic [ref=e882]:
+                - generic [ref=e883]: Vulnerable Corpus
+                - generic [ref=e884]: 취약점 탐지 검증
+              - generic [ref=e885]:
+                - generic [ref=e886]: Vuln Code의도적 취약 코드
+                - generic [ref=e887]: ▶
+                - generic [ref=e888]: 취약점 탐지
+            - generic [ref=e889]:
+              - generic [ref=e890]: 새 오탐이 발견되면?
+              - generic [ref=e891]:
+                - generic [ref=e892]: 1. FP 발생 코드 → Safe Corpus에 추가
+                - generic [ref=e893]: 2. 규칙/스코핑 수정으로 엔진 개선
+                - generic [ref=e894]: 3. 회귀 방지 E2E 테스트에 포함 → 재발 방지
+              - generic [ref=e895]: 이 사이클을 매 릴리스마다 자동으로 돌려 “같은 오탐은 두 번 허용하지 않는” 스캐너를 만듭니다.
+      - generic [ref=e897]:
+        - generic [ref=e898]:
+          - generic [ref=e899]: Competitive (Evidence-Based)
+          - heading "근거 기반 비교(재현 가능)" [level=2] [ref=e900]
+          - paragraph [ref=e901]: 경쟁사 우위/열위 주장은 동일 코퍼스·동일 지표·재현 가능한 아티팩트가 있을 때만 표시합니다. SonarQube는 본 리포지토리에서 아직 동일 조건으로 측정하지 않아 “미측정”으로 표기합니다.
+        - generic [ref=e902]: "벤치마크 데이터 로드 실패: signal is aborted without reason"
+        - table [ref=e904]:
+          - rowgroup [ref=e905]:
+            - row "항목 SecurityScanner Commercial Bandit OSS Semgrep OSS/Pro SonarQube Community/Pro" [ref=e906]:
+              - columnheader "항목" [ref=e907]
+              - columnheader "SecurityScanner Commercial" [ref=e908]:
+                - generic [ref=e909]: SecurityScanner
+                - generic [ref=e910]: Commercial
+              - columnheader "Bandit OSS" [ref=e911]:
+                - generic [ref=e912]: Bandit
+                - generic [ref=e913]: OSS
+              - columnheader "Semgrep OSS/Pro" [ref=e914]:
+                - generic [ref=e915]: Semgrep
+                - generic [ref=e916]: OSS/Pro
+              - columnheader "SonarQube Community/Pro" [ref=e917]:
+                - generic [ref=e918]: SonarQube
+                - generic [ref=e919]: Community/Pro
+          - rowgroup [ref=e920]:
+            - row "Benchmark 범위 3 analyzers 3 analyzers 3 analyzers 미측정" [ref=e921]:
+              - cell "Benchmark 범위" [ref=e922]
+              - cell "3 analyzers" [ref=e923]
+              - cell "3 analyzers" [ref=e924]
+              - cell "3 analyzers" [ref=e925]
+              - cell "미측정" [ref=e926]
+            - row "Macro Precision n/a 100.0% 100.0% 미측정" [ref=e927]:
+              - cell "Macro Precision" [ref=e928]
+              - cell "n/a" [ref=e929]
+              - cell "100.0%" [ref=e930]
+              - cell "100.0%" [ref=e931]
+              - cell "미측정" [ref=e932]
+            - row "Macro Recall n/a 10.0% 5.0% 미측정" [ref=e933]:
+              - cell "Macro Recall" [ref=e934]
+              - cell "n/a" [ref=e935]
+              - cell "10.0%" [ref=e936]
+              - cell "5.0%" [ref=e937]
+              - cell "미측정" [ref=e938]
+            - row "Macro F1 n/a 0.172 0.087 미측정" [ref=e939]:
+              - cell "Macro F1" [ref=e940]
+              - cell "n/a" [ref=e941]
+              - cell "0.172" [ref=e942]
+              - cell "0.087" [ref=e943]
+              - cell "미측정" [ref=e944]
+        - generic [ref=e945]:
+          - paragraph [ref=e946]: "근거: `artifacts/benchmarks/competitive/latest/competitive_report.md` (timestamp=20260417_115950)"
+          - paragraph [ref=e947]: "manifest: `datasets/real_corpus/manifest.jsonl`"
+          - paragraph [ref=e948]: Bandit/Semgrep 매핑은 CWE 기반 1차 매핑이며(리포트 Notes 참조), 도구 설정/룰셋에 따라 변동될 수 있습니다.
+      - generic [ref=e950]:
+        - generic [ref=e951]:
+          - generic [ref=e952]: 요금제
+          - heading "SLA/근거 기반 가격 정책" [level=2] [ref=e953]
+          - paragraph [ref=e954]:
+            - text: "계약서에 표기 가능한 SLA는 SoT(`contract_performance.json`) 기반으로만 산정합니다."
+            - text: "현재 계약서 SLA 표기 가능:"
+            - strong [ref=e955]: 31/32
+          - generic [ref=e956]:
+            - button "월간 결제" [ref=e957] [cursor=pointer]
+            - button "연간 결제-20%" [ref=e958] [cursor=pointer]
+        - generic [ref=e959]:
+          - generic [ref=e960]:
+            - generic [ref=e961]:
+              - heading "Starter" [level=3] [ref=e962]
+              - paragraph [ref=e963]: 개인/소규모 팀을 위한 기본 플랜
+            - generic [ref=e965]:
+              - generic [ref=e966]: 79,000
+              - generic [ref=e967]: /월
+            - list [ref=e968]:
+              - listitem [ref=e969]:
+                - img [ref=e970]
+                - text: 월 10,000 라인 분석
+              - listitem [ref=e972]:
+                - img [ref=e973]
+                - text: 1개 프로젝트
+              - listitem [ref=e975]:
+                - img [ref=e976]
+                - text: 32개 분석기 전체 사용
+              - listitem [ref=e978]:
+                - img [ref=e979]
+                - text: GitHub 연동
+              - listitem [ref=e981]:
+                - img [ref=e982]
+                - text: 기본 리포트(JSON/SARIF)
+              - listitem [ref=e984]:
+                - img [ref=e985]
+                - text: 이메일 지원
+            - button "시작하기" [ref=e987] [cursor=pointer]
+          - generic [ref=e988]:
+            - generic [ref=e989]: 추천
+            - generic [ref=e990]:
+              - heading "Professional" [level=3] [ref=e991]
+              - paragraph [ref=e992]: 확장 가능한 팀/프로덕션 CI 플랜
+            - generic [ref=e994]:
+              - generic [ref=e995]: 249,000
+              - generic [ref=e996]: /월
+            - list [ref=e997]:
+              - listitem [ref=e998]:
+                - img [ref=e999]
+                - text: 월 100,000 라인 분석
+              - listitem [ref=e1001]:
+                - img [ref=e1002]
+                - text: 10개 프로젝트
+              - listitem [ref=e1004]:
+                - img [ref=e1005]
+                - text: 32개 분석기 전체 사용
+              - listitem [ref=e1007]:
+                - img [ref=e1008]
+                - text: GitHub/GitLab/Bitbucket 연동
+              - listitem [ref=e1010]:
+                - img [ref=e1011]
+                - text: CI/CD 통합(Jenkins, CircleCI)
+              - listitem [ref=e1013]:
+                - img [ref=e1014]
+                - text: Slack/Teams 알림
+              - listitem [ref=e1016]:
+                - img [ref=e1017]
+                - text: SARIF 업로드(코드 스캐닝)
+              - listitem [ref=e1019]:
+                - img [ref=e1020]
+                - text: 우선 지원(24h 응답)
+            - generic [ref=e1022]:
+              - generic [ref=e1023]:
+                - img [ref=e1024]
+                - generic [ref=e1026]: SLA/근거
+              - list [ref=e1027]:
+                - listitem [ref=e1028]:
+                  - img [ref=e1029]
+                  - text: "계약서 SLA 표기 가능: 31/32"
+                - listitem [ref=e1031]:
+                  - img [ref=e1032]
+                  - text: "정확도 SLA(Real Corpus): 12"
+                - listitem [ref=e1034]:
+                  - img [ref=e1035]
+                  - text: "정합성 SLA(Snapshot): 19"
+            - button "연간 플랜 시작" [ref=e1037] [cursor=pointer]
+          - generic [ref=e1038]:
+            - generic [ref=e1039]:
+              - heading "Enterprise" [level=3] [ref=e1040]
+              - paragraph [ref=e1041]: 규제/감사/대규모 조직을 위한 맞춤 플랜
+            - generic [ref=e1044]: 문의
+            - list [ref=e1045]:
+              - listitem [ref=e1046]:
+                - img [ref=e1047]
+                - text: 무제한 라인 분석
+              - listitem [ref=e1049]:
+                - img [ref=e1050]
+                - text: 무제한 프로젝트
+              - listitem [ref=e1052]:
+                - img [ref=e1053]
+                - text: 온프렘/전용망 배포 옵션
+              - listitem [ref=e1055]:
+                - img [ref=e1056]
+                - text: SSO/SAML
+              - listitem [ref=e1058]:
+                - img [ref=e1059]
+                - text: 전담 기술 지원
+              - listitem [ref=e1061]:
+                - img [ref=e1062]
+                - text: SIEM/SARIF 연동 지원
+              - listitem [ref=e1064]:
+                - img [ref=e1065]
+                - text: LLM 기반 설명 기능(옵션, 정책 기반)
+            - generic [ref=e1067]:
+              - generic [ref=e1068]:
+                - img [ref=e1069]
+                - generic [ref=e1071]: SLA/근거
+              - list [ref=e1072]:
+                - listitem [ref=e1073]:
+                  - img [ref=e1074]
+                  - text: "계약서 SLA 표기 가능: 31/32"
+                - listitem [ref=e1076]:
+                  - img [ref=e1077]
+                  - text: "정확도 SLA(Real Corpus): 12개 · 양성 표본 합계 606"
+                - listitem [ref=e1079]:
+                  - img [ref=e1080]
+                  - text: "정합성 SLA(Snapshot): 19개 · fixture 스냅샷 100% 일치"
+                - listitem [ref=e1082]:
+                  - img [ref=e1083]
+                  - text: 운영 SLO/SLA는 docs/ops_slo.md 초안 기준으로 계약 범위에서 협의
+            - button "문의하기" [ref=e1085] [cursor=pointer]
+      - generic [ref=e1087]:
+        - generic [ref=e1088]:
+          - generic [ref=e1089]: Evidence
+          - heading "재현 가능한 근거" [level=2] [ref=e1090]
+          - paragraph [ref=e1091]: 기능/성능/보안 주장은 “문서·아티팩트·테스트·E2E 캡처”로만 말합니다.
+        - generic [ref=e1092]:
+          - generic [ref=e1093]:
+            - generic [ref=e1094]: "32"
+            - generic [ref=e1095]: 분석기
+          - generic [ref=e1096]:
+            - generic [ref=e1097]: 10/10
+            - generic [ref=e1098]: OWASP Top10
+          - generic [ref=e1099]:
+            - generic [ref=e1100]: 2/12
+            - generic [ref=e1101]: Q2 Blind
+          - generic [ref=e1102]:
+            - generic [ref=e1103]: SaaS/On-Prem
+            - generic [ref=e1104]: 배포 모드
+        - generic [ref=e1105]:
+          - generic [ref=e1106]:
+            - heading "E2E 검증(Playwright)" [level=3] [ref=e1107]
+            - paragraph [ref=e1108]: SaaS/온프레미스에서 한국어 UI → 스캔 → 결과/리포트 흐름을 자동 캡처(스크린샷/trace)로 재현합니다.
+            - generic [ref=e1109]:
+              - generic [ref=e1110]: SaaS
+              - generic [ref=e1111]: On-Prem
+              - generic [ref=e1112]: Trace
+          - generic [ref=e1113]:
+            - heading "계약 성능 SoT(Real Corpus/Snapshot)" [level=3] [ref=e1114]
+            - paragraph [ref=e1115]: "`contract_performance.json`(SoT)에서 SLA 가능 여부와 CI95를 자동 로드해, 계약/제안 문구를 근거와 1:1로 고정합니다."
+            - generic [ref=e1116]:
+              - generic [ref=e1117]: SoT
+              - generic [ref=e1118]: SLA
+              - generic [ref=e1119]: CI95
+          - generic [ref=e1120]:
+            - heading "경쟁 벤치마크(동일 코퍼스)" [level=3] [ref=e1121]
+            - paragraph [ref=e1122]: 동일 코퍼스에서 Bandit/Semgrep 대비 confusion/metrics를 비교해 “왜 우리인가”를 수치로 제시합니다.
+            - generic [ref=e1123]:
+              - generic [ref=e1124]: Bandit
+              - generic [ref=e1125]: Semgrep
+              - generic [ref=e1126]: Benchmark
+          - generic [ref=e1127]:
+            - heading "CC/GS 적합성 검증(내부)" [level=3] [ref=e1128]
+            - paragraph [ref=e1129]: 32개 분석기 기능/문서/테스트 증빙을 묶어 제출 가능 상태로 관리합니다.
+            - generic [ref=e1130]:
+              - generic [ref=e1131]: CC(EAL2)
+              - generic [ref=e1132]: GS
+              - generic [ref=e1133]: Evidence
+        - generic [ref=e1134]:
+          - paragraph [ref=e1135]: “근거”를 먼저 보고 판단할 수 있도록 자료를 공개합니다
+          - link "검증 자료 보기" [ref=e1136] [cursor=pointer]:
+            - /url: "#validation"
+            - text: 검증 자료 보기
+            - img [ref=e1137]
+      - generic [ref=e1140]:
+        - generic [ref=e1141]:
+          - generic [ref=e1142]: FAQ
+          - heading "자주 묻는 질문" [level=2] [ref=e1143]
+          - paragraph [ref=e1144]: 궁금한 점이 있으시면 언제든 문의해주세요.
+        - generic [ref=e1145]:
+          - generic [ref=e1146]:
+            - button "현재 공개 가능한 검증 수치는 무엇인가요?" [ref=e1147] [cursor=pointer]:
+              - generic [ref=e1148]: 현재 공개 가능한 검증 수치는 무엇인가요?
+              - img [ref=e1149]
+            - generic [ref=e1152]: 외부에 공개 가능한 기준은 integrity-clean hold-out generic-only 11/15 PASS와 2026-Q2 blind corpus 2/12 PASS입니다. signature-enabled 15/15 수치는 내부 재현 전용이며 외부 주장에 사용하지 않습니다. OWASP Java Benchmark 11/11은 합성 벤치마크 참고 수치로만 구분해 표시합니다.
+          - generic [ref=e1153]:
+            - button "어떤 언어와 프레임워크를 지원하나요?" [ref=e1154] [cursor=pointer]:
+              - generic [ref=e1155]: 어떤 언어와 프레임워크를 지원하나요?
+              - img [ref=e1156]
+            - generic [ref=e1158]: 현재는 Python과 JavaScript/TypeScript를 우선 지원합니다. 언어/프레임워크 지원 범위는 분석기(룰) 단위로 확장되며, 근거(SoT/테스트)가 확보된 항목부터 순차적으로 추가합니다.
+          - generic [ref=e1159]:
+            - button "CI/CD 파이프라인에 어떻게 통합하나요?" [ref=e1160] [cursor=pointer]:
+              - generic [ref=e1161]: CI/CD 파이프라인에 어떻게 통합하나요?
+              - img [ref=e1162]
+            - generic [ref=e1164]: API/CLI 기반으로 GitHub Actions, GitLab CI, Bitbucket Pipelines 등에서 자동 스캔을 구성할 수 있습니다. 예제 파이프라인 문서를 제공하며, 조직 환경(망분리/온프레미스/권한 모델)에 맞춘 구성이 가능합니다.
+          - generic [ref=e1165]:
+            - button "소스 코드가 외부로 전송되나요?" [ref=e1166] [cursor=pointer]:
+              - generic [ref=e1167]: 소스 코드가 외부로 전송되나요?
+              - img [ref=e1168]
+            - generic [ref=e1170]: SaaS 모드에서는 스캔을 위해 코드가 서버로 전송됩니다. 소스 비업로드가 필요한 경우 온프레미스(망분리 포함) 배포를 지원합니다. 또한 LLM은 기본값이 로컬이며, 원격 LLM은 명시적 동의(allow_remote_llm) 없이는 사용되지 않습니다.
+          - generic [ref=e1171]:
+            - button "기존 SAST 도구에서 마이그레이션할 수 있나요?" [ref=e1172] [cursor=pointer]:
+              - generic [ref=e1173]: 기존 SAST 도구에서 마이그레이션할 수 있나요?
+              - img [ref=e1174]
+            - generic [ref=e1176]: SARIF/JSON 등 표준 출력으로 기존 도구와 병행 운영하거나, 리포트 포맷을 맞춰 점진적으로 전환할 수 있습니다. 조직별 규칙/워크플로우 이관은 PoC 범위에서 지원합니다.
+          - generic [ref=e1177]:
+            - button "무료 체험은 어떻게 하나요?" [ref=e1178] [cursor=pointer]:
+              - generic [ref=e1179]: 무료 체험은 어떻게 하나요?
+              - img [ref=e1180]
+            - generic [ref=e1182]: SaaS 모드에서 회원가입 시 trial 플랜(14일)이 자동 부여됩니다. 온프레미스는 내부 PoC/평가 환경으로 설치해 검증할 수 있습니다.
+          - generic [ref=e1183]:
+            - button "커스텀 규칙을 추가할 수 있나요?" [ref=e1184] [cursor=pointer]:
+              - generic [ref=e1185]: 커스텀 규칙을 추가할 수 있나요?
+              - img [ref=e1186]
+            - generic [ref=e1188]: 현재는 내장 분석기(32개) 중심으로 제공하며, 조직 특화 룰/정책 룰은 요청 기반으로 확장합니다.
+          - generic [ref=e1189]:
+            - button "기술 지원은 어떻게 받나요?" [ref=e1190] [cursor=pointer]:
+              - generic [ref=e1191]: 기술 지원은 어떻게 받나요?
+              - img [ref=e1192]
+            - generic [ref=e1194]: Starter 플랜은 이메일 지원, Professional 플랜은 우선 지원(24시간 내 응답)을 제공합니다. Enterprise 플랜은 전담 성공 매니저와 SLA가 보장됩니다.
+        - generic [ref=e1195]:
+          - heading "더 궁금한 점이 있으신가요?" [level=3] [ref=e1196]
+          - paragraph [ref=e1197]: 전문 상담원이 답변해드립니다.
+          - link "문의하기" [ref=e1198] [cursor=pointer]:
+            - /url: "#contact"
+            - text: 문의하기
+            - img [ref=e1199]
+      - generic [ref=e1206]:
+        - generic [ref=e1209]: 14일 무료 체험
+        - heading "근거 기반 보안 분석, 지금 시작하세요" [level=2] [ref=e1210]:
+          - text: 근거 기반 보안 분석,
+          - text: 지금 시작하세요
+        - paragraph [ref=e1211]:
+          - text: 근거 기반 리포트를 제공하는 Security Scanner로
+          - text: 개발팀의 보안 워크플로우를 혁신하세요.
+        - generic [ref=e1212]:
+          - link "무료 체험 시작" [ref=e1213] [cursor=pointer]:
+            - /url: "#pricing"
+            - text: 무료 체험 시작
+            - img [ref=e1214]
+          - link "데모 보기" [ref=e1216] [cursor=pointer]:
+            - /url: "#demo"
+            - img [ref=e1217]
+            - text: 데모 보기
+        - generic [ref=e1220]:
+          - generic [ref=e1221]:
+            - img [ref=e1222]
+            - text: SaaS/온프레미스 지원
+          - generic [ref=e1224]:
+            - img [ref=e1225]
+            - text: 근거(SoT/리포트) 공개
+          - generic [ref=e1227]:
+            - img [ref=e1228]
+            - text: 표준 리포트(SARIF/HTML/JSON)
+      - generic [ref=e1231]:
+        - generic [ref=e1232]:
+          - generic [ref=e1233]: Contact
+          - heading "문의하기" [level=2] [ref=e1234]
+          - paragraph [ref=e1235]:
+            - text: 궁금한 점이 있으시면 언제든 연락주세요.
+            - text: 24시간 내에 답변 드리겠습니다.
+        - generic [ref=e1236]:
+          - generic [ref=e1237]:
+            - link "이메일 sales@securityscanner.io" [ref=e1238] [cursor=pointer]:
+              - /url: mailto:sales@securityscanner.io
+              - img [ref=e1240]
+              - generic [ref=e1242]:
+                - generic [ref=e1243]: 이메일
+                - generic [ref=e1244]: sales@securityscanner.io
+            - link "전화 02-1234-5678" [ref=e1245] [cursor=pointer]:
+              - /url: tel:02-1234-5678
+              - img [ref=e1247]
+              - generic [ref=e1249]:
+                - generic [ref=e1250]: 전화
+                - generic [ref=e1251]: 02-1234-5678
+            - link "주소 서울시 강남구 테헤란로 123" [ref=e1252] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e1254]
+              - generic [ref=e1257]:
+                - generic [ref=e1258]: 주소
+                - generic [ref=e1259]: 서울시 강남구 테헤란로 123
+            - generic [ref=e1260]:
+              - generic [ref=e1261]: SNS
+              - generic [ref=e1262]:
+                - link [ref=e1263] [cursor=pointer]:
+                  - /url: "#"
+                  - img [ref=e1264]
+                - link [ref=e1266] [cursor=pointer]:
+                  - /url: "#"
+                  - img [ref=e1267]
+                - link [ref=e1269] [cursor=pointer]:
+                  - /url: "#"
+                  - img [ref=e1270]
+          - generic [ref=e1274]:
+            - generic [ref=e1275]:
+              - generic [ref=e1276]: 문의 유형
+              - combobox [ref=e1277]:
+                - option "일반 문의" [selected]
+                - option "구매 상담"
+                - option "Enterprise 문의"
+                - option "제휴 문의"
+                - option "기술 지원"
+            - generic [ref=e1278]:
+              - generic [ref=e1279]:
+                - generic [ref=e1280]: 이름 *
+                - textbox "홍길동" [ref=e1281]
+              - generic [ref=e1282]:
+                - generic [ref=e1283]: 이메일 *
+                - textbox "email@company.com" [ref=e1284]
+            - generic [ref=e1285]:
+              - generic [ref=e1286]: 회사명
+              - textbox "회사명을 입력하세요" [ref=e1287]
+            - generic [ref=e1288]:
+              - generic [ref=e1289]: 메시지 *
+              - textbox "문의 내용을 입력하세요" [ref=e1290]
+            - button "문의 보내기" [ref=e1291] [cursor=pointer]:
+              - text: 문의 보내기
+              - img [ref=e1292]
+    - contentinfo [ref=e1294]:
+      - generic [ref=e1296]:
+        - generic [ref=e1297]:
+          - link "Security Scanner" [ref=e1298] [cursor=pointer]:
+            - /url: /
+            - img [ref=e1300]
+            - generic [ref=e1302]: Security Scanner
+          - paragraph [ref=e1303]: 근거 기반 검증과 재현 가능한 SARIF/HTML/JSON 리포트를 제공합니다.
+          - generic [ref=e1304]:
+            - link [ref=e1305] [cursor=pointer]:
+              - /url: https://github.com/securityscanner
+              - img [ref=e1306]
+            - link [ref=e1308] [cursor=pointer]:
+              - /url: https://linkedin.com/company/securityscanner
+              - img [ref=e1309]
+            - link [ref=e1311] [cursor=pointer]:
+              - /url: mailto:contact@securityscanner.io
+              - img [ref=e1312]
+        - generic [ref=e1314]:
+          - heading "제품" [level=4] [ref=e1315]
+          - list [ref=e1316]:
+            - listitem [ref=e1317]:
+              - link "기능 소개" [ref=e1318] [cursor=pointer]:
+                - /url: "#features"
+            - listitem [ref=e1319]:
+              - link "가격 정책" [ref=e1320] [cursor=pointer]:
+                - /url: "#pricing"
+            - listitem [ref=e1321]:
+              - link "라이브 데모" [ref=e1322] [cursor=pointer]:
+                - /url: "#demo"
+            - listitem [ref=e1323]:
+              - link "API 문서" [ref=e1324] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e1325]:
+              - link "변경 이력" [ref=e1326] [cursor=pointer]:
+                - /url: /changelog
+        - generic [ref=e1327]:
+          - heading "회사" [level=4] [ref=e1328]
+          - list [ref=e1329]:
+            - listitem [ref=e1330]:
+              - link "회사 소개" [ref=e1331] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e1332]:
+              - link "블로그" [ref=e1333] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e1334]:
+              - link "채용" [ref=e1335] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e1336]:
+              - link "파트너" [ref=e1337] [cursor=pointer]:
+                - /url: /partners
+        - generic [ref=e1338]:
+          - heading "지원" [level=4] [ref=e1339]
+          - list [ref=e1340]:
+            - listitem [ref=e1341]:
+              - link "고객센터" [ref=e1342] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e1343]:
+              - link "FAQ" [ref=e1344] [cursor=pointer]:
+                - /url: "#faq"
+            - listitem [ref=e1345]:
+              - link "문의하기" [ref=e1346] [cursor=pointer]:
+                - /url: "#contact"
+            - listitem [ref=e1347]:
+              - link "서비스 상태" [ref=e1348] [cursor=pointer]:
+                - /url: /status
+        - generic [ref=e1349]:
+          - heading "법적 고지" [level=4] [ref=e1350]
+          - list [ref=e1351]:
+            - listitem [ref=e1352]:
+              - link "이용약관" [ref=e1353] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e1354]:
+              - link "개인정보처리방침" [ref=e1355] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e1356]:
+              - link "보안정책" [ref=e1357] [cursor=pointer]:
+                - /url: /security
+      - generic [ref=e1360]:
+        - generic [ref=e1362]: © 2026 Security Scanner. All rights reserved.
+        - generic [ref=e1363]:
+          - generic [ref=e1368]: 시스템 정상
+          - generic [ref=e1369]: "|"
+          - generic [ref=e1370]: 한국어 🇰🇷
+  - button "Open Next.js Dev Tools" [ref=e1376] [cursor=pointer]:
+    - img [ref=e1377]
+  - alert [ref=e1380]
+```

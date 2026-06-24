@@ -1,0 +1,202 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "Security Scanner 홈으로 이동" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e9]
+          - generic [ref=e12]:
+            - text: Security Scanner
+            - paragraph [ref=e13]: AI-Powered Vulnerability Detection
+        - navigation "메인 네비게이션" [ref=e14]:
+          - link "스캔" [ref=e15] [cursor=pointer]:
+            - /url: /scan
+          - link "SBOM" [ref=e16] [cursor=pointer]:
+            - /url: /sbom
+          - link "기능" [ref=e17] [cursor=pointer]:
+            - /url: /#features
+          - link "공급망" [ref=e18] [cursor=pointer]:
+            - /url: /#supply-chain
+          - link "데모" [ref=e19] [cursor=pointer]:
+            - /url: /#demo
+          - link "가격" [ref=e20] [cursor=pointer]:
+            - /url: /#pricing
+          - link "FAQ" [ref=e21] [cursor=pointer]:
+            - /url: /#faq
+        - generic [ref=e22]:
+          - button "로그인" [ref=e23] [cursor=pointer]
+          - button "무료 체험" [ref=e24] [cursor=pointer]
+    - main [ref=e25]:
+      - main [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - generic [ref=e30]:
+              - paragraph [ref=e31]: Agent Dashboard
+              - generic [ref=e32]: 필터를 다시 적용하고 있습니다
+            - heading "코드 반출 없는 운영 대시보드" [level=1] [ref=e33]
+            - paragraph [ref=e34]: 로컬 CLI 또는 GitLab Runner가 업로드한 스캔 메타데이터를 테넌트 범위에서 확인합니다. 팀이 지정된 스캔은 해당 팀 관리자와 멤버에게만 노출됩니다.
+          - generic [ref=e35]:
+            - link "온보딩 체크리스트" [ref=e36] [cursor=pointer]:
+              - /url: /onboarding
+            - link "운영 설정" [ref=e37] [cursor=pointer]:
+              - /url: /settings
+            - link "스캔 페이지" [ref=e38] [cursor=pointer]:
+              - /url: /scan
+            - link "API 문서 보기" [ref=e39] [cursor=pointer]:
+              - /url: /docs
+        - generic [ref=e40]: 인증이 필요합니다. X-API-Key 헤더 또는 Bearer 토큰을 제공하세요.
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - paragraph [ref=e43]: 총 업로드 스캔
+            - paragraph [ref=e44]: "0"
+          - generic [ref=e45]:
+            - paragraph [ref=e46]: 누적 취약점 수
+            - paragraph [ref=e47]: "0"
+          - generic [ref=e48]:
+            - paragraph [ref=e49]: 프로젝트 수
+            - paragraph [ref=e50]: "0"
+          - generic [ref=e51]:
+            - paragraph [ref=e52]: Metadata-only 비율
+            - paragraph [ref=e53]: 0%
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]:
+                - heading "최근 스캔" [level=2] [ref=e58]
+                - paragraph [ref=e59]: 프로젝트, 브랜치, 팀, 수집 경로 기준으로 최근 업로드 이력을 확인합니다.
+              - generic [ref=e60]: 최근 50건 기준
+            - generic [ref=e61]:
+              - textbox "프로젝트 slug" [ref=e62]
+              - textbox "브랜치" [ref=e63]
+              - combobox [ref=e64]:
+                - option "모든 팀" [selected]
+              - combobox [ref=e65]:
+                - option "모든 소스" [selected]
+                - option "로컬 에이전트"
+                - option "GitLab Runner"
+            - button "필터 초기화" [ref=e67] [cursor=pointer]
+            - generic [ref=e69]:
+              - paragraph [ref=e70]: 현재 조건에 맞는 스캔 이력이 없습니다.
+              - paragraph [ref=e71]: 첫 스캔을 실행하거나 필터를 비워 전체 이력을 다시 확인해 보세요.
+              - generic [ref=e72]:
+                - link "스캔 시작" [ref=e73] [cursor=pointer]:
+                  - /url: /scan
+                - link "온보딩 보기" [ref=e74] [cursor=pointer]:
+                  - /url: /onboarding
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - heading "현재 정책" [level=2] [ref=e77]
+              - paragraph [ref=e78]: 정책 정보를 불러오지 못했습니다.
+            - generic [ref=e79]:
+              - heading "심각도 분포" [level=2] [ref=e80]
+              - generic [ref=e81]:
+                - generic [ref=e82]:
+                  - generic [ref=e83]: CRITICAL
+                  - generic [ref=e84]: "0"
+                - generic [ref=e85]:
+                  - generic [ref=e86]: HIGH
+                  - generic [ref=e87]: "0"
+                - generic [ref=e88]:
+                  - generic [ref=e89]: MEDIUM
+                  - generic [ref=e90]: "0"
+                - generic [ref=e91]:
+                  - generic [ref=e92]: LOW
+                  - generic [ref=e93]: "0"
+                - generic [ref=e94]:
+                  - generic [ref=e95]: INFO
+                  - generic [ref=e96]: "0"
+            - generic [ref=e97]:
+              - heading "로컬 CLI 빠른 시작" [level=2] [ref=e98]
+              - paragraph [ref=e99]: 소스 코드를 서버로 직접 보내지 않고 분석하려면 고객 환경에서 CLI를 실행한 뒤, 결과 메타데이터만 업로드하면 됩니다.
+              - code [ref=e101]: pip install "securityscanner[server]" python -m unified_analyzers.cli scan . \ --profile ci \ --upload-results \ --server-url https://scanner.example.com \ --api-key YOUR_AGENT_KEY \ --project-slug team/repo \ --source-kind local_agent
+    - contentinfo [ref=e102]:
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - link "Security Scanner" [ref=e106] [cursor=pointer]:
+            - /url: /
+            - img [ref=e108]
+            - generic [ref=e110]: Security Scanner
+          - paragraph [ref=e111]: 근거 기반 검증과 재현 가능한 SARIF/HTML/JSON 리포트를 제공합니다.
+          - generic [ref=e112]:
+            - link [ref=e113] [cursor=pointer]:
+              - /url: https://github.com/securityscanner
+              - img [ref=e114]
+            - link [ref=e116] [cursor=pointer]:
+              - /url: https://linkedin.com/company/securityscanner
+              - img [ref=e117]
+            - link [ref=e119] [cursor=pointer]:
+              - /url: mailto:contact@securityscanner.io
+              - img [ref=e120]
+        - generic [ref=e122]:
+          - heading "제품" [level=4] [ref=e123]
+          - list [ref=e124]:
+            - listitem [ref=e125]:
+              - link "기능 소개" [ref=e126] [cursor=pointer]:
+                - /url: "#features"
+            - listitem [ref=e127]:
+              - link "가격 정책" [ref=e128] [cursor=pointer]:
+                - /url: "#pricing"
+            - listitem [ref=e129]:
+              - link "라이브 데모" [ref=e130] [cursor=pointer]:
+                - /url: "#demo"
+            - listitem [ref=e131]:
+              - link "API 문서" [ref=e132] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e133]:
+              - link "변경 이력" [ref=e134] [cursor=pointer]:
+                - /url: /changelog
+        - generic [ref=e135]:
+          - heading "회사" [level=4] [ref=e136]
+          - list [ref=e137]:
+            - listitem [ref=e138]:
+              - link "회사 소개" [ref=e139] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e140]:
+              - link "블로그" [ref=e141] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e142]:
+              - link "채용" [ref=e143] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e144]:
+              - link "파트너" [ref=e145] [cursor=pointer]:
+                - /url: /partners
+        - generic [ref=e146]:
+          - heading "지원" [level=4] [ref=e147]
+          - list [ref=e148]:
+            - listitem [ref=e149]:
+              - link "고객센터" [ref=e150] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e151]:
+              - link "FAQ" [ref=e152] [cursor=pointer]:
+                - /url: "#faq"
+            - listitem [ref=e153]:
+              - link "문의하기" [ref=e154] [cursor=pointer]:
+                - /url: "#contact"
+            - listitem [ref=e155]:
+              - link "서비스 상태" [ref=e156] [cursor=pointer]:
+                - /url: /status
+        - generic [ref=e157]:
+          - heading "법적 고지" [level=4] [ref=e158]
+          - list [ref=e159]:
+            - listitem [ref=e160]:
+              - link "이용약관" [ref=e161] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e162]:
+              - link "개인정보처리방침" [ref=e163] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e164]:
+              - link "보안정책" [ref=e165] [cursor=pointer]:
+                - /url: /security
+      - generic [ref=e168]:
+        - generic [ref=e170]: © 2026 Security Scanner. All rights reserved.
+        - generic [ref=e171]:
+          - generic [ref=e176]: 시스템 정상
+          - generic [ref=e177]: "|"
+          - generic [ref=e178]: 한국어 🇰🇷
+  - button "Open Next.js Dev Tools" [ref=e184] [cursor=pointer]:
+    - img [ref=e185]
+  - alert [ref=e188]
+```

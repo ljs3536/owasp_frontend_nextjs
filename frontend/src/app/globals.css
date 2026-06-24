@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 15, 23, 42;
+  --background-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 248, 250, 252;
+    --background-rgb: 2, 6, 23;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 18px; /* Base font size increased from 16px */
+}
+
+@media (max-width: 640px) {
+  html {
+    font-size: 16px; /* Mobile: keep readable */
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+  font-family: 'KoPub World Dotum', 'KoPub Dotum', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans KR', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.7; /* Better readability */
+}
+
+/* Selection */
+::selection {
+  background: rgba(42, 164, 255, 0.3);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}
+
+/* Hero Section Gradient */
+.hero-gradient {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(42, 164, 255, 0.15), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 0%, rgba(34, 197, 94, 0.1), transparent),
+    linear-gradient(to bottom, rgb(var(--background-rgb)), rgb(var(--background-rgb)));
+}
+
+.dark .hero-gradient {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(42, 164, 255, 0.2), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 0%, rgba(34, 197, 94, 0.15), transparent),
+    linear-gradient(to bottom, #020617, #0f172a);
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.8);
+}
+
+/* Card Styles */
+.card-hover {
+  @apply transition-all duration-300;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.dark .card-hover:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #2aa4ff 0%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Score Badge */
+.score-badge {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.4);
+}
+
+/* Glow Effects */
+.glow-blue {
+  box-shadow: 0 0 40px rgba(42, 164, 255, 0.3);
+}
+
+.glow-green {
+  box-shadow: 0 0 40px rgba(34, 197, 94, 0.3);
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200;
+  box-shadow: 0 4px 14px rgba(42, 164, 255, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(42, 164, 255, 0.4);
+}
+
+.btn-secondary {
+  @apply bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-semibold px-6 py-3 rounded-xl border border-slate-200 dark:border-slate-700 transition-all duration-200;
+}
+
+.btn-secondary:hover {
+  @apply bg-slate-50 dark:bg-slate-700;
+  transform: translateY(-2px);
+}
+
+/* Pricing Card */
+.pricing-popular {
+  @apply relative border-2 border-brand-500;
+}
+
+.pricing-popular::before {
+  content: '가장 인기';
+  @apply absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-full;
+}
+
+/* Severity Badges */
+.severity-critical {
+  @apply bg-red-600 text-white;
+}
+.severity-high {
+  @apply bg-orange-500 text-white;
+}
+.severity-medium {
+  @apply bg-yellow-500 text-black;
+}
+.severity-low {
+  @apply bg-blue-500 text-white;
+}
+.severity-info {
+  @apply bg-gray-500 text-white;
+}
+
+/* Code Editor */
+.monaco-editor {
+  border-radius: 8px;
+}
+
+/* Animated Grid Background */
+.grid-bg {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+}
+
+/* Fade animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Stagger children */
+.stagger-children > * {
+  opacity: 0;
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.1s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.2s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.3s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.4s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.5s; }
+
+/* Number counter animation */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Pulse ring for CTA */
+.pulse-ring {
+  @apply absolute inset-0 rounded-xl;
+  animation: pulseRing 2s ease-out infinite;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+/* Toast notification */
+.toast-enter {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Comparison table */
+.comparison-winner {
+  @apply bg-accent-50 dark:bg-accent-900/20;
+}
+
+.comparison-winner td {
+  @apply font-semibold text-accent-700 dark:text-accent-400;
+}

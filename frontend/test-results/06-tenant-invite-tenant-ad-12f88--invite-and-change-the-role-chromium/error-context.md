@@ -1,0 +1,127 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "Security Scanner 홈으로 이동" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e9]
+          - generic [ref=e12]:
+            - text: Security Scanner
+            - paragraph [ref=e13]: AI-Powered Vulnerability Detection
+        - navigation "메인 네비게이션" [ref=e14]:
+          - link "스캔" [ref=e15] [cursor=pointer]:
+            - /url: /scan
+          - link "SBOM" [ref=e16] [cursor=pointer]:
+            - /url: /sbom
+          - link "기능" [ref=e17] [cursor=pointer]:
+            - /url: /#features
+          - link "공급망" [ref=e18] [cursor=pointer]:
+            - /url: /#supply-chain
+          - link "데모" [ref=e19] [cursor=pointer]:
+            - /url: /#demo
+          - link "가격" [ref=e20] [cursor=pointer]:
+            - /url: /#pricing
+          - link "FAQ" [ref=e21] [cursor=pointer]:
+            - /url: /#faq
+        - generic [ref=e22]:
+          - button "로그인" [ref=e23] [cursor=pointer]
+          - button "무료 체험" [ref=e24] [cursor=pointer]
+    - main [ref=e25]:
+      - main [ref=e27]:
+        - generic [ref=e28]:
+          - paragraph [ref=e29]: 운영 설정
+          - heading "로그인이 필요합니다" [level=1] [ref=e30]
+          - paragraph [ref=e31]: API 키, 팀, 웹훅, 에이전트 정책은 계정 권한이 필요한 운영 기능입니다. 로그인 후 다시 접근하세요.
+          - link "홈에서 로그인하기" [ref=e32] [cursor=pointer]:
+            - /url: /
+    - contentinfo [ref=e33]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - link "Security Scanner" [ref=e37] [cursor=pointer]:
+            - /url: /
+            - img [ref=e39]
+            - generic [ref=e41]: Security Scanner
+          - paragraph [ref=e42]: 근거 기반 검증과 재현 가능한 SARIF/HTML/JSON 리포트를 제공합니다.
+          - generic [ref=e43]:
+            - link [ref=e44] [cursor=pointer]:
+              - /url: https://github.com/securityscanner
+              - img [ref=e45]
+            - link [ref=e47] [cursor=pointer]:
+              - /url: https://linkedin.com/company/securityscanner
+              - img [ref=e48]
+            - link [ref=e50] [cursor=pointer]:
+              - /url: mailto:contact@securityscanner.io
+              - img [ref=e51]
+        - generic [ref=e53]:
+          - heading "제품" [level=4] [ref=e54]
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "기능 소개" [ref=e57] [cursor=pointer]:
+                - /url: "#features"
+            - listitem [ref=e58]:
+              - link "가격 정책" [ref=e59] [cursor=pointer]:
+                - /url: "#pricing"
+            - listitem [ref=e60]:
+              - link "라이브 데모" [ref=e61] [cursor=pointer]:
+                - /url: "#demo"
+            - listitem [ref=e62]:
+              - link "API 문서" [ref=e63] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e64]:
+              - link "변경 이력" [ref=e65] [cursor=pointer]:
+                - /url: /changelog
+        - generic [ref=e66]:
+          - heading "회사" [level=4] [ref=e67]
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - link "회사 소개" [ref=e70] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e71]:
+              - link "블로그" [ref=e72] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e73]:
+              - link "채용" [ref=e74] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e75]:
+              - link "파트너" [ref=e76] [cursor=pointer]:
+                - /url: /partners
+        - generic [ref=e77]:
+          - heading "지원" [level=4] [ref=e78]
+          - list [ref=e79]:
+            - listitem [ref=e80]:
+              - link "고객센터" [ref=e81] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e82]:
+              - link "FAQ" [ref=e83] [cursor=pointer]:
+                - /url: "#faq"
+            - listitem [ref=e84]:
+              - link "문의하기" [ref=e85] [cursor=pointer]:
+                - /url: "#contact"
+            - listitem [ref=e86]:
+              - link "서비스 상태" [ref=e87] [cursor=pointer]:
+                - /url: /status
+        - generic [ref=e88]:
+          - heading "법적 고지" [level=4] [ref=e89]
+          - list [ref=e90]:
+            - listitem [ref=e91]:
+              - link "이용약관" [ref=e92] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e93]:
+              - link "개인정보처리방침" [ref=e94] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e95]:
+              - link "보안정책" [ref=e96] [cursor=pointer]:
+                - /url: /security
+      - generic [ref=e99]:
+        - generic [ref=e101]: © 2026 Security Scanner. All rights reserved.
+        - generic [ref=e102]:
+          - generic [ref=e107]: 시스템 정상
+          - generic [ref=e108]: "|"
+          - generic [ref=e109]: 한국어 🇰🇷
+  - button "Open Next.js Dev Tools" [ref=e115] [cursor=pointer]:
+    - img [ref=e116]
+  - alert [ref=e119]
+```
