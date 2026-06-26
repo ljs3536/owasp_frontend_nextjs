@@ -1,0 +1,12 @@
+docker buildx build --platform linux/amd64 -t next-app:latest --load .
+
+docker save -o next-app.tar next-app:latest
+
+# 1. 기존 이미지 삭제 (용량 확보를 위해 필수!)
+docker rmi next-app:latest
+
+# 2. 전송받은 파일 로드
+docker load -i /home/app/next-app.tar
+
+# 3. 컨테이너 실행
+docker run -d -p 3000:3000 --name next-app-container next-app:latest
